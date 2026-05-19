@@ -1,10 +1,11 @@
 
-
-
-
-
 git branch second (Making new branch)
 git branch (switch branch)
 git checkout second
 git switch main 
- 
+git checkout -b third (make branch with switch branch)
+git switch -c fourth (make branch with switch branch)
+
+git branch -D third (branch delete)
+git merge second (second branch file content merge to other branch) the push
+
